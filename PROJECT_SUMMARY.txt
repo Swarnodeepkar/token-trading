@@ -1,0 +1,57 @@
+# Project Structure Summary
+
+## Total Files: 29 TypeScript/React files
+
+### Component Architecture (Atomic Design)
+
+**Atoms (7 components):**
+- Button.tsx - CVA-styled button with multiple variants
+- Badge.tsx - Status badges with color coding
+- Tooltip.tsx - Radix UI accessible tooltips
+- Popover.tsx - Radix UI popover component
+- Dialog.tsx - Modal dialog system
+- Skeleton.tsx - Loading placeholder
+
+**Molecules (6 components):**
+- TokenInfo.tsx - Token display with verification badge
+- PriceCell.tsx - Price with flash animation on updates
+- PercentageChange.tsx - Percentage change with trend icons
+- MiniChart.tsx - Recharts sparkline visualization
+- TokenActions.tsx - Action popover with social links
+- TabNavigation.tsx - Tab switching interface
+- TableSkeleton.tsx - Table loading state
+
+**Organisms (3 components):**
+- TokenTable.tsx - Main table with sorting and animations
+- TokenDiscovery.tsx - Complete feature implementation
+- ErrorBoundary.tsx - Error handling wrapper
+
+**Providers (1 component):**
+- Providers.tsx - Redux + React Query + Tooltip providers
+
+### Business Logic & State
+
+**Store (3 files):**
+- index.ts - Redux store configuration
+- tokenSlice.ts - Token state management
+- hooks.ts - Typed Redux hooks
+
+**Services (2 files):**
+- mockData.ts - Mock data generation
+- websocket.ts - WebSocket service simulation
+
+**Custom Hooks (4 files):**
+- useTokens.ts - React Query data fetching
+- useWebSocket.ts - WebSocket connection manager
+- usePreviousPrices.ts - Price tracking for animations
+- useSortedAndFilteredTokens.ts - Sorting/filtering logic
+
+**Types (1 file):**
+- token.ts - Comprehensive TypeScript definitions
+
+**Utils (2 files):**
+- cn.ts - Class name utility
+- format.ts - Number/currency/date formatting
+
+## Development Server
+Server is running at: http://localhost:3000
